@@ -17,5 +17,4 @@ erDiagram
         string lastName
         int age
     }
-    MANUFACTURER only one to zero or more CAR
 ```
