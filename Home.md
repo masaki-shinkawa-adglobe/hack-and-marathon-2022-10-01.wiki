@@ -23,21 +23,21 @@ erDiagram
   }
   rooms {
     BIGINT id PK
-    BIGINT admin_id
+    BIGINT admin_id FK
     TIMESTAMP created_at
     TIMESTAMP updated_at
     TIMESTAMP deleted_at
   }
   chats {
     BIGINT id PK
-    BIGINT user_id
-    BIGINT room_id
+    BIGINT user_id FK
+    BIGINT room_id FK
     TIMESTAMP create_at
     VARCHAR message
   }
   user_profiles {
     BIGINT id PK
-    BIGINT user_id
+    BIGINT user_id FK
     VARCHAR user_name
     INT gender_id
     TIMESTAMP birthday
@@ -49,7 +49,7 @@ erDiagram
   }
   room_profiles {
     BIGINT id PK
-    BIGINT room_id
+    BIGINT room_id FK
     VARCHAR room_name
     TIMESTAMP start_date
     TIMESTAMP end_date
